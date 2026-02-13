@@ -65,6 +65,11 @@ button {
   padding: 0.5rem;
 }
 
+button a {
+  text-decoration: none;
+  color: var(--clr-primary-700);
+}
+
 input::placeholder {
   color: var(--clr-primary-700), 0.2;
 }
@@ -93,8 +98,8 @@ input::placeholder {
 }
 
 .box {
-  height: 3rem;
-  width: 3rem;
+  height: 0.91rem;
+  width: 0.91rem;
   background-color: white;
   border: 0.8px solid var(--clr-neutral-400);
 }
@@ -104,4 +109,5 @@ input::placeholder {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+  z-index: 99;
 }
