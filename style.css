@@ -1,0 +1,107 @@
+:root {
+  --clr-primary-900: rgb(34, 40, 49);
+  --clr-primary-700: rgb(0, 173, 181);
+
+  --clr-neutral-600: rgb(57, 62, 70);
+  --clr-neutral-400: rgb(238, 238, 238);
+
+  --clr-accent-500: rgb(108, 117, 203);
+
+  --fs-neutral: 20px;
+
+  --fw-neutral: 600;
+
+  --ff-neutral: "Poppins", sans-serif;
+}
+
+.hidden {
+  display: none;
+  visibility: hidden;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  font-family: var(--ff-neutral);
+  font-size: var(--fs-neutral);
+  font-weight: var(--fw-neutral);
+}
+
+body {
+  background-color: var(--clr-primary-700);
+}
+
+.container {
+  max-width: 1200px;
+  margin-inline: auto;
+  height: auto;
+}
+
+.header {
+  margin: 2rem 0;
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+}
+
+input,
+button {
+  background-color: var(--clr-primary-900);
+  color: var(--clr-primary-700);
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+}
+
+input::placeholder {
+  color: var(--clr-primary-700), 0.2;
+}
+
+.sketch {
+  height: 85vh;
+  width: 85vw;
+  /* background-color: red; */
+  position: relative;
+}
+
+.sketch .sketch-box {
+  /* background-color: blue; */
+  height: 80vh;
+  width: 80vw;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.box {
+  height: 3rem;
+  width: 3rem;
+  background-color: white;
+  border: 0.8px solid var(--clr-neutral-400);
+}
+
+#startGame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
